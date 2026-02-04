@@ -1,0 +1,1 @@
+A systems with two modules. A sales module and admin module. Sales module is incahrge of displaying the goods in the store, and also facilitates their selling by recording the items sold. Admin module conducts the overall management of the system, by updating stock, and also seller authentication management
